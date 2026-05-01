@@ -1,5 +1,3 @@
-import { useContext } from 'react'
-import { AuthContext } from '../context/AuthContext'
 import Navbar from '../components/Navbar'
 import HeroSection from '../components/HeroSection'
 import AboutSection from '../components/AboutSection'
@@ -12,24 +10,18 @@ import ContactSection from '../components/ContactSection'
 import Footer from '../components/Footer'
 
 const HomePage = () => {
-  const { isAuthenticated } = useContext(AuthContext)
-
   return (
     <div className="min-h-screen bg-bg text-text-primary">
       <Navbar />
       <HeroSection />
       
-      {isAuthenticated && (
-        <>
-          <AboutSection />
-          <SkillsSection />
-          <ProjectsSection />
-          <ExperienceSection />
-          <EducationSection />
-          <AchievementsSection />
-          <ContactSection />
-        </>
-      )}
+      <AboutSection />
+      <SkillsSection />
+      <ProjectsSection />
+      <ExperienceSection />
+      <EducationSection />
+      <AchievementsSection />
+      <ContactSection />
       
       <Footer />
     </div>
