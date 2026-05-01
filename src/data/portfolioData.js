@@ -11,8 +11,8 @@ const portfolioData = {
   },
 
   links: {
-    github: "https://github.com/faisal96kp",
-    linkedin: "https://linkedin.com/in/faisal96kp",
+    github: "https://github.com/Falco0906",
+    linkedin: "https://www.linkedin.com/in/faisal-khan-5a383a355",
     codechef: "https://www.codechef.com/users/faisalkhan_79",
   },
 
